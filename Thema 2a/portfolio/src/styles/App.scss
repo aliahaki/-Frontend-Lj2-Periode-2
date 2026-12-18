@@ -1,4 +1,4 @@
-// Kleuren uit mijn Figma-ontwerp
+// Kleuren uit Figma
 $primary: #78543b;
 $secondary: #536f59;
 $cream: #faf7f2;
@@ -6,21 +6,127 @@ $beige: #f0e8de;
 $dark: #34291f;
 $muted: #85786d;
 
-// Bootstrap importeren
+// Bootstrap
 @import 'bootstrap/scss/bootstrap';
+
+// Lettertypen
+@font-face {
+  font-family: 'DM Sans';
+  src: url('../assets/DMSans_400Regular.ttf');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('../assets/DMSans_700Bold.ttf');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../assets/CormorantGaramond_400Regular.ttf');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../assets/CormorantGaramond_400Regular_Italic.ttf');
+  font-style: italic;
+  font-weight: 400;
+}
 
 // Algemene styling
 body {
   margin: 0;
   background-color: $cream;
   color: $dark;
-  font-family: Arial, sans-serif;
+  font-family: 'DM Sans', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 a {
   text-decoration: none;
 }
 
-html {
-  scroll-behavior: smooth;
+.container {
+  max-width: 1224px;
+}
+
+// Navigatiebalk
+.site-header {
+  background-color: $cream;
+
+  .navbar {
+    min-height: 96px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .brand {
+    font-size: 30px;
+    font-weight: 700;
+    color: $dark;
+    letter-spacing: -1px;
+
+    span {
+      color: $primary;
+    }
+  }
+
+  .navbar-nav {
+    gap: 12px;
+  }
+
+  .nav-link {
+    color: $muted;
+    font-size: 14px;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+
+  .navbar-toggler {
+    border: none;
+    color: $dark;
+    font-size: 24px;
+  }
+}
+
+// Open voor stage
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: $beige;
+  color: $dark;
+  padding: 8px 13px;
+  border-radius: 40px;
+  font-size: 12px;
+}
+
+// Groen bolletje
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: $secondary;
+  border-radius: 50%;
+}
+
+// Mobiele versie
+@media (max-width: 991px) {
+  .site-header {
+    .navbar {
+      min-height: 70px;
+      padding: 15px 24px;
+    }
+
+    .navbar-nav {
+      gap: 5px;
+      padding: 15px 0;
+    }
+  }
 }

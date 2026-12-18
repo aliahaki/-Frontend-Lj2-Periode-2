@@ -1,10 +1,14 @@
+import Navbar from './components/Navbar'
+
 function App() {
   return (
-    <main className="container mt-5">
-      <h1>Hallo, ik ben Alia!</h1>
-      <p>Software Developer Student</p>
-    </main>
-  );
+    <>
+      <Navbar />
+
+      <main id="home">
+      </main>
+    </>
+  )
 }
 
-export default App;
+export default App

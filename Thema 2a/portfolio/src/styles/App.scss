@@ -1,0 +1,26 @@
+// Kleuren uit mijn Figma-ontwerp
+$primary: #78543b;
+$secondary: #536f59;
+$cream: #faf7f2;
+$beige: #f0e8de;
+$dark: #34291f;
+$muted: #85786d;
+
+// Bootstrap importeren
+@import 'bootstrap/scss/bootstrap';
+
+// Algemene styling
+body {
+  margin: 0;
+  background-color: $cream;
+  color: $dark;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
